@@ -9,3 +9,5 @@ This repository is my learning space.
 - Commits and branches
 - Version control
 - Programming
+- Learn HTML
+- Understand how websites work
